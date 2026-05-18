@@ -42,6 +42,19 @@ This option applies to:
 
 ---
 
+## 📚 Documentation hub
+
+Operator guidance is being split into focused pages under [`docs/`](docs/README.md):
+
+- [Node quick start](docs/node-quick-start.md)
+- [Upgrade guide](docs/upgrades.md)
+- [Validator operations](docs/validator-operations.md)
+- [Troubleshooting](docs/troubleshooting.md)
+
+The one-page setup guide remains below for continuity while the docs hub evolves.
+
+---
+
 ## 1. ⚙️ System Requirements
 
 ### Hardware
